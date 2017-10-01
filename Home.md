@@ -7,3 +7,11 @@
 * Synchronised the remote github repository with the local repository
 * Gone through SFB research paper to get a thorough understanding of algo.
 
+## **Week 2 (September 23 -30 , 2017)**
+* Studied how to compile and run programs on ns-3
+* Started reading paper on SFB.
+* Made a survey document based on paper reading.
+* Started studying various component required for SFB.
+
+
+
