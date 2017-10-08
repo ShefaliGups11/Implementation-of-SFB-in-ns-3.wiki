@@ -13,5 +13,8 @@
 * Made a survey document based on paper reading.
 * Started studying various component required for SFB.
 
+## **Week 3 (October 2-7 , 2017)**
+* Studied Blue's implementation in ns-2.
+* Studied SFB's linux code.
 
 
