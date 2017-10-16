@@ -17,4 +17,6 @@
 * Studied Blue's implementation in ns-2.
 * Studied SFB's linux code.
 
+## **Week 4 (October 8-15 , 2017)**
+* Got a deeper understanding of SFB and got doubt cleared from Vivek Jain.
 
