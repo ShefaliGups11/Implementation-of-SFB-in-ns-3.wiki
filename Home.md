@@ -23,3 +23,7 @@
 ## **Week 5 (October 16-21 , 2017)**
 * pushed updated header and cc file for SFB.
 
+
+## **Week 6 (October 23-28 , 2017)**
+* Stuck on  problem of hash function implementation,trying to figure out how to resolve it.Consulting with instructors ,on line resources and linux Kernel code of SFB.
+
