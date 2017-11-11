@@ -38,5 +38,21 @@
   * Added example for SFB.
   * Rectified the bugs found in the code.
     
+## Summary
+# List of files modified:
 
+    *examples/traffic-control/wscript
+    *src/traffic-control/wscript
+    *src/internet/model/ipv4-packet-filter.cc
+    *src/internet/model/ipv4-packet-filter.h
+    *src/internet/model/ipv4-packet-filter.cc
+    *src/internet/model/ipv6-packet-filter.h
+    *src/internet/model/ipv6-packet-filter.cc
+
+# List of files newly added:
+
+    *src/traffic-control/model/sfb-queue-disc.cc
+    *src/traffic-control/model/sfb-queue-disc.h
+    *src/traffic-control/test/sfb-queue-disc-test-suite.cc
+    *examples/traffic-control/sfb-example.cc
 
