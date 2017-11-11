@@ -41,13 +41,13 @@
 ## Summary
 ## List of files modified:
 
-    *examples/traffic-control/wscript
-    *src/traffic-control/wscript
-    *src/internet/model/ipv4-packet-filter.cc
-    *src/internet/model/ipv4-packet-filter.h
-    *src/internet/model/ipv4-packet-filter.cc
-    *src/internet/model/ipv6-packet-filter.h
-    *src/internet/model/ipv6-packet-filter.cc
+    examples/traffic-control/wscript
+    src/traffic-control/wscript
+    src/internet/model/ipv4-packet-filter.cc
+    src/internet/model/ipv4-packet-filter.h
+    src/internet/model/ipv4-packet-filter.cc
+    src/internet/model/ipv6-packet-filter.h
+    src/internet/model/ipv6-packet-filter.cc
 
 ## List of files newly added:
 
