@@ -30,3 +30,13 @@
 ## **Week 7 (October 29-3 November , 2017)**
 * Implemented Rate-limit function of SFB.
 
+
+## **Week 8(November 4-9,2017)**
+  * Hash functionality and hash change functionality added.
+  * Modified code to match with paper.
+  * Added new test-suite.
+  * Added example for SFB.
+  * Rectified the bugs found in the code.
+    
+
+
