@@ -45,7 +45,6 @@
     src/traffic-control/wscript
     src/internet/model/ipv4-packet-filter.cc
     src/internet/model/ipv4-packet-filter.h
-    src/internet/model/ipv4-packet-filter.cc
     src/internet/model/ipv6-packet-filter.h
     src/internet/model/ipv6-packet-filter.cc
 
